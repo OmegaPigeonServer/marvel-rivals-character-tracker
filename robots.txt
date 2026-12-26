@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omegapigeonserver.github.io/marvel-rivals-character-tracker/sitemap.xml
